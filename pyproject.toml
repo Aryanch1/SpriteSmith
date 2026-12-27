@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spritesmith"
+version = "1.0.0"
+description = "One sentence in, game ready pixel character art, sprite sheets, a tile map and a playable page out. Standard library only."
+authors = [{ name = "Aryanmouli Cherupalli" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+spritesmith = "spritesmith.cli:main"
+
+[tool.setuptools]
+packages = ["spritesmith"]
